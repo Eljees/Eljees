@@ -71,6 +71,7 @@ DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
   <sub>ISCRA Talks · фото / photo: @romanpnn · <a href="https://eljees.github.io/#talk-photos">фотографии выступления / talk photos</a></sub>
 </p>
 
+- **[КИБ-2026](https://eljees.github.io/#kib-2026-mephi)**, НИЯУ МИФИ, Москва, 3 декабря — «Доказательный триаж SAST с локальными языковыми моделями» · [видео](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [тезисы, т. 2, с. 16–17](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17) · [кадры и иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery)
 - **IEEE CCCI 2026**, Шанхай, 17 октября — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* · доклад по видеосвязи из Шанхая · [сертификат участия](https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf) · [программа](https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16) · [материалы](https://eljees.github.io/#ccci-2026)
 - **ISCRA Talks 2026** — «Не все дефекты одинаковы: как структура SAST-находки ломает LLM-триаж» · [слайды](https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf)
 - **OFFZONE 2026**, трек AppSec.Zone — «ZeroFalse для SAST: локальные LLM, evidence-gate и триаж без галлюцинаций» · [слайды](https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf) · [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390)

@@ -21,6 +21,7 @@ finding back to a human.*
 | 📚 Публикации и выступления | [tumanov-portfolio](https://github.com/Eljees/tumanov-portfolio) — YAML-реестр статей, докладов и заявок |
 | 🧩 Исходник сайта | [eljees.github.io](https://github.com/Eljees/eljees.github.io) |
 | 💼 LinkedIn | https://www.linkedin.com/in/yury-tumanov-bb55b531/ |
+| 💬 Контакты · Contact | [Telegram · @psychodrake](https://t.me/psychodrake) · [WeChat · el'Aria (QR)](https://eljees.github.io/assets/contacts/wechat.png) |
 
 ### Открытый код
 

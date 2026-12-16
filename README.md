@@ -63,16 +63,17 @@ DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
 ### Доклады 2026
 
-<p>
-  <a href="https://eljees.github.io/#talk-photos">
-    <img src="https://eljees.github.io/assets/photos/iscra-talks-stage.png" width="240" alt="Юрий Туманов на сцене ISCRA Talks / Yuriy Tumanov speaking at ISCRA Talks">
-  </a>
-  <br>
-  <sub>ISCRA Talks · фото / photo: @romanpnn · <a href="https://eljees.github.io/#talk-photos">фотографии выступления / talk photos</a></sub>
-</p>
-
+- **[IEEE ICCC 2026](https://eljees.github.io/#iccc-2026)**, Чэнду, 12 декабря — *Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines* · [видео](https://www.youtube.com/watch?v=9fNWCXnYSmU) · [слайды](https://eljees.github.io/slides/ICCC_2026_IC012_Tumanov.pdf) · [фото и иллюстрации](https://eljees.github.io/#iccc-2026-gallery)
 - **[КИБ-2026](https://eljees.github.io/#kib-2026-mephi)**, НИЯУ МИФИ, Москва, 3 декабря — «Доказательный триаж SAST с локальными языковыми моделями» · [видео](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [тезисы, т. 2, с. 16–17](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17) · [кадры и иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery)
+- **[День «Ростелекома» в ПГУТИ](https://eljees.github.io/#rostelecom-pguti-2026)**, Самара, 24 ноября — «ИИ в ИБ: всё есть яд и всё есть лекарство» · [видео](https://www.youtube.com/watch?v=VQJUQZAnpt8) · [слайды](https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf) · [кадры и иллюстрации](https://eljees.github.io/#rostelecom-pguti-2026-gallery)
 - **IEEE CCCI 2026**, Шанхай, 17 октября — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* · доклад по видеосвязи из Шанхая · [сертификат участия](https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf) · [программа](https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16) · [материалы](https://eljees.github.io/#ccci-2026)
-- **ISCRA Talks 2026** — «Не все дефекты одинаковы: как структура SAST-находки ломает LLM-триаж» · [слайды](https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf)
+- **[ISCRA Talks 2026](https://eljees.github.io/#iscra-talks-2026)**, Москва, 19 сентября — «Не все дефекты одинаковы: как структура SAST-находки ломает LLM-триаж» · [слайды](https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf)
+  <p>
+    <a href="https://eljees.github.io/#talk-photos">
+      <img src="https://eljees.github.io/assets/photos/iscra-talks-stage.png" width="240" alt="Юрий Туманов на сцене ISCRA Talks / Yuriy Tumanov speaking at ISCRA Talks">
+    </a>
+    <br>
+    <sub>ISCRA Talks · фото / photo: @romanpnn · <a href="https://eljees.github.io/#talk-photos">фотографии выступления / talk photos</a></sub>
+  </p>
 - **OFFZONE 2026**, трек AppSec.Zone — «ZeroFalse для SAST: локальные LLM, evidence-gate и триаж без галлюцинаций» · [слайды](https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf) · [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390)
 - **ёPRSTCON 2026** — «От мешка false positive до нормального вердикта» · [видео, слайды, транскрипт](https://www.yoprstcon.ru/articles_manual_locB_html/11-zerofalse-llm-triage.html)

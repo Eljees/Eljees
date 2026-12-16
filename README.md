@@ -28,12 +28,21 @@ finding back to a human.*
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-К 15 ноября 2026 года — **139 публичных PR приняты в сторонние репозитории за последние 12 месяцев** (15.11.2025–15.11.2026; [выборка GitHub](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-11-15..2026-11-15&type=pullrequests)).
+**16 декабря 2026 · 16 December 2026**
 
-As of 15 November 2026: **139 public PRs merged into external repositories over the past 12 months** (15 November 2025–15 November 2026).
+За 12 месяцев · Last 12 months (16.12.2025–16.12.2026)
 
-На эту дату: **117 открытых PR**, **41 PR закрыт без merge**. За всё время: принятые патчи в **66 проектах**, всего затронуто **133 репозиториев**.
-As of that date: **117 open PRs**, **41 closed without merge**. All time: accepted patches in **66 projects**, **133 repositories** contributed to.
+| Показатель · Metric | GitHub |
+|---|---:|
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-16..2026-12-16&type=pullrequests) | **146** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **276** |
+| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **458** |
+
+За всё время отправлено **298** публичных PR в **134** сторонних репозитория. Принято **146** PR в **68** проектах, **107** открыто, **45** закрыто без слияния.
+
+*All time: **298** public PRs across **134** external repositories. **146** merged in **68** projects, **107** open and **45** closed without merging.*
+
+[Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 
 Живые счётчики: [смерджённые PR](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged&type=pullrequests) ·
 [все PR](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic&type=pullrequests)

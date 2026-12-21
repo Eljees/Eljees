@@ -16,7 +16,7 @@ finding back to a human.*
 
 | | |
 |---|---|
-| 🌐 Сайт-портфолио | **https://eljees.github.io** |
+| 🌐 Сайт-портфолио | **https://eljees.github.io** · [中文](https://eljees.github.io/?lang=zh) |
 | 🎓 Google Scholar | **https://scholar.google.com/citations?user=iH0LwcAAAAAJ** |
 | 📚 Публикации и выступления | [tumanov-portfolio](https://github.com/Eljees/tumanov-portfolio) — YAML-реестр статей, докладов и заявок |
 | 🧩 Исходник сайта | [eljees.github.io](https://github.com/Eljees/eljees.github.io) |
@@ -29,19 +29,19 @@ finding back to a human.*
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-**16 декабря 2026 · 16 December 2026**
+**21 декабря 2026 · 21 December 2026**
 
-За 12 месяцев · Last 12 months (16.12.2025–16.12.2026)
+За 12 месяцев · Last 12 months (21.12.2025–21.12.2026)
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-16..2026-12-16&type=pullrequests) | **146** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **276** |
-| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **458** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-21..2026-12-21&type=pullrequests) | **157** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **320** |
+| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **511** |
 
-За всё время отправлено **298** публичных PR в **134** сторонних репозитория. Принято **146** PR в **68** проектах, **107** открыто, **45** закрыто без слияния.
+Всего публичных PR в сторонних репозиториях — **387**. Репозиториев — **201**. Принято **157** PR в **77** проектах, **184** открыто, **46** закрыто без слияния.
 
-*All time: **298** public PRs across **134** external repositories. **146** merged in **68** projects, **107** open and **45** closed without merging.*
+*All time: **387** public PRs across **201** external repositories. **157** merged in **77** projects, **184** open and **46** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 
@@ -49,6 +49,11 @@ DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 [все PR](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic&type=pullrequests)
 
 ### В фокусе медиа · In the media
+
+**«Ростелеком» · Внутренний портал · Rostelecom intranet**
+
+- 16.12.2026 · [IEEE ICCC, Чэнду · Chengdu](https://eljees.github.io/#rt-portal-iccc-2026) · [中文](https://eljees.github.io/?lang=zh#rt-portal-iccc-2026)
+- 03.11.2026 · [IEEE CCCI, Шанхай · Shanghai](https://eljees.github.io/#rt-portal-ccci-2026) · [中文](https://eljees.github.io/?lang=zh#rt-portal-ccci-2026)
 
 **Tproger · 18 сентября 2026 · Экспертный комментарий**
 

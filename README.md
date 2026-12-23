@@ -29,19 +29,19 @@ finding back to a human.*
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-**21 декабря 2026 · 21 December 2026**
+**23 декабря 2026 · 23 December 2026**
 
-За 12 месяцев · Last 12 months (21.12.2025–21.12.2026)
+За 12 месяцев · Last 12 months (23.12.2025–23.12.2026)
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-21..2026-12-21&type=pullrequests) | **157** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **320** |
-| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **511** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-23..2026-12-23&type=pullrequests) | **247** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **422** |
+| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **533** |
 
-Всего публичных PR в сторонних репозиториях — **387**. Репозиториев — **201**. Принято **157** PR в **77** проектах, **184** открыто, **46** закрыто без слияния.
+Всего публичных PR в сторонних репозиториях — **685**. Репозиториев — **449**. Принято **247** PR в **146** проектах, **388** открыто, **50** закрыто без слияния.
 
-*All time: **387** public PRs across **201** external repositories. **157** merged in **77** projects, **184** open and **46** closed without merging.*
+*All time: **685** public PRs across **449** external repositories. **247** merged in **146** projects, **388** open and **50** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 

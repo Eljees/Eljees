@@ -29,19 +29,19 @@ finding back to a human.*
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-**23 декабря 2026 · 23 December 2026**
+**26 декабря 2026 · 26 December 2026**
 
-За 12 месяцев · Last 12 months (23.12.2025–23.12.2026)
+За 12 месяцев · Last 12 months (26.12.2025–26.12.2026)
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-23..2026-12-23&type=pullrequests) | **247** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **422** |
-| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **533** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-26..2026-12-26&type=pullrequests) | **267** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **449** |
+| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **544** |
 
-Всего публичных PR в сторонних репозиториях — **685**. Репозиториев — **449**. Принято **247** PR в **146** проектах, **388** открыто, **50** закрыто без слияния.
+Всего публичных PR в сторонних репозиториях — **684**. Репозиториев — **447**. Принято **267** PR в **160** проектах, **361** открыто, **56** закрыто без слияния.
 
-*All time: **685** public PRs across **449** external repositories. **247** merged in **146** projects, **388** open and **50** closed without merging.*
+*All time: **684** public PRs across **447** external repositories. **267** merged in **160** projects, **361** open and **56** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 

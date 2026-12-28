@@ -66,19 +66,19 @@ In 2026, I presented this research online from Shanghai at [IEEE CCCI](https://e
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-**26 декабря 2026 · 26 December 2026**
+**28 декабря 2026 · 28 December 2026**
 
-За 12 месяцев · Last 12 months (26.12.2025–26.12.2026)
+За 12 месяцев · Last 12 months (28.12.2025–28.12.2026)
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-26..2026-12-26&type=pullrequests) | **267** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **449** |
-| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **544** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-28..2026-12-28&type=pullrequests) | **294** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **485** |
+| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **564** |
 
-Всего публичных PR в сторонних репозиториях — **684**. Репозиториев — **447**. Принято **267** PR в **160** проектах, **361** открыто, **56** закрыто без слияния.
+Всего публичных PR в сторонних репозиториях — **758**. Репозиториев — **503**. Принято **294** PR в **181** проектах, **405** открыто, **59** закрыто без слияния.
 
-*All time: **684** public PRs across **447** external repositories. **267** merged in **160** projects, **361** open and **56** closed without merging.*
+*All time: **758** public PRs across **503** external repositories. **294** merged in **181** projects, **405** open and **59** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 

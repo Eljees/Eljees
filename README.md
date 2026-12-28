@@ -68,17 +68,17 @@ DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
 **28 декабря 2026 · 28 December 2026**
 
-За 12 месяцев · Last 12 months (28.12.2025–28.12.2026)
+За всё время · All time
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged+merged%3A2025-12-28..2026-12-28&type=pullrequests) | **294** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **485** |
-| Пуши в публичные репозитории Eljees, включая форки · Pushes to public repositories owned by Eljees, including forks | **564** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged&type=pullrequests) | **294** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **548** |
+| Пуши в доступной истории публичных репозиториев Eljees, включая форки · Pushes recorded in the available history of Eljees’s public repositories, including forks | **574** |
 
-Всего публичных PR в сторонних репозиториях — **758**. Репозиториев — **503**. Принято **294** PR в **181** проектах, **405** открыто, **59** закрыто без слияния.
+Всего **760** публичных PR в **505** сторонних репозиториях. Принято **294** PR в **181** проекте, **406** открыто, **60** закрыто без слияния.
 
-*All time: **758** public PRs across **503** external repositories. **294** merged in **181** projects, **405** open and **59** closed without merging.*
+***760** public PRs across **505** external repositories. **294** merged in **181** projects, **406** open and **60** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 

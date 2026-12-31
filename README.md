@@ -66,19 +66,19 @@ In 2026, I presented this research online from Shanghai at [IEEE CCCI](https://e
 PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, syft, grype, scancode-toolkit, cve-bin-tool,
 DependencyCheck, kubescape, MobSF, OpenSCAP, sbomqs и другие.
 
-**30 декабря 2026 · 30 December 2026**
+**31 декабря 2026 · 31 December 2026**
 
 За всё время · All time
 
 | Показатель · Metric | GitHub |
 |---|---:|
-| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged&type=pullrequests) | **335** |
-| Коммиты в публичных репозиториях · Commits credited in public repositories | **602** |
-| Пуши в доступной истории публичных репозиториев Eljees, включая форки · Pushes recorded in the available history of Eljees’s public repositories, including forks | **594** |
+| [Принятые PR в сторонних проектах · PRs merged into external projects](https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees+is%3Apublic+is%3Amerged&type=pullrequests) | **371** |
+| Коммиты в публичных репозиториях · Commits credited in public repositories | **644** |
+| Пуши в доступной истории публичных репозиториев Eljees, включая форки · Pushes recorded in the available history of Eljees’s public repositories, including forks | **619** |
 
-Всего **1009** публичных PR в **753** сторонних репозиториях. Принято **335** PR в **215** проектах, **610** открыто, **64** закрыто без слияния.
+Всего **1207** публичных PR в **950** сторонних репозиториях. Принято **371** PR в **249** проектах, **770** открыто, **66** закрыто без слияния.
 
-***1009** public PRs across **753** external repositories. **335** merged in **215** projects, **610** open and **64** closed without merging.*
+***1207** public PRs across **950** external repositories. **371** merged in **249** projects, **770** open and **66** closed without merging.*
 
 [Как считали · Methodology](https://github.com/Eljees/eljees.github.io#github-activity)
 
